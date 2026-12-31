@@ -21,6 +21,7 @@ Nice and simple application to manage users and groups in multiple directory ser
 ----
 
 :Doc:    `LdapCherry documentation on ReadTheDoc <http://ldapcherry.readthedocs.org/en/latest/>`_
+:Demo:   `LdapCherry live demo <https://ldapcherry.kakwalab.ovh/>`_ (login: ``admin``, password: ``admin``)
 :Dev:    `LdapCherry source code on GitHub <https://github.com/kakwa/ldapcherry>`_
 :PyPI:   `LdapCherry package on Pypi <http://pypi.python.org/pypi/ldapcherry>`_
 :License: MIT
@@ -57,6 +58,12 @@ The default backend plugins permit to manage Ldap and Active Directory.
 ***************
 
 `Screenshots <http://ldapcherry.readthedocs.org/en/latest/screenshots.html#image1>`_.
+
+********
+  Demo
+********
+
+A live demo is available at `https://ldapcherry.kakwalab.ovh/ <https://ldapcherry.kakwalab.ovh/>`_ (login: ``admin``, password: ``admin``).
 
 ***********
   Try out
