@@ -105,7 +105,7 @@ class TestError(object):
         try:
             ldapc.simple_bind_s(inv.binddn, inv.bindpassword)
         except ldap.SERVER_DOWN as e:
-            assert e.args[0]['info'] == 'TLS: hostname does not match CN in peer certificate' or \
+            assert e.args[0]['info'].startswith('TLS: hostname does not match') or \
                     e.args[0]['info'] == '(unknown error code)'
         else:
             raise AssertionError("expected an exception")

@@ -106,7 +106,7 @@ def _is_html_error(line):
 
 def htmlvalidator(page):
     document, errors = tidy_document(page,
-        options={'numeric-entities':1})
+        options={'numeric-entities': 1, 'doctype': 'auto'})
     f = tempfile()
     for line in errors.splitlines():
         if _is_html_error(line):
