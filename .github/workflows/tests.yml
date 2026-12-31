@@ -16,4 +16,4 @@ jobs:
       run: sudo ./tests/test_env/deploy.sh
 
     - name: Test
-      run: python3 setup.py test 
+      run: python3 -m pytest

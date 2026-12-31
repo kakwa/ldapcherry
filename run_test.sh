@@ -5,7 +5,7 @@ Gre='\33[0;32m';
 RCol='\33[0m';
 
 cd `dirname $0`
-python3 setup.py test #&&\
+python3 -m pytest #&&\
 #printf "\nPEP 8 compliance check:\n\n"
 #pep8 \
 #    --recurssive ./ \
